@@ -4,28 +4,28 @@
 class Redpencil < Formula
   desc "Helper for the redpencil Chrome extension: sends page comments to your coding agent"
   homepage "https://github.com/zupolgec/redpencil"
-  version "0.3.14"
+  version "0.3.15"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/zupolgec/redpencil/releases/download/v0.3.14/redpencil_darwin_arm64.tar.gz"
-      sha256 "f5278115af277a1c8ea39065ce5e507ee37c1bb9262a814d564ddb987f9a8756"
+      url "https://github.com/zupolgec/redpencil/releases/download/v0.3.15/redpencil_darwin_arm64.tar.gz"
+      sha256 "6d965a2eafe7b58c093c4592d822c68a421c8bd460c2c4d098c0f0bc3b094c7e"
     end
     on_intel do
-      url "https://github.com/zupolgec/redpencil/releases/download/v0.3.14/redpencil_darwin_amd64.tar.gz"
-      sha256 "4e9c4741888fb94a8bc80d843a7ef60d4613c2ce624773abdabc20ab441e9da9"
+      url "https://github.com/zupolgec/redpencil/releases/download/v0.3.15/redpencil_darwin_amd64.tar.gz"
+      sha256 "d4e31215ae1ae7f9cf0c3eeeddc22e197a5a3a832b643935ef9a3ee86235f8f4"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/zupolgec/redpencil/releases/download/v0.3.14/redpencil_linux_arm64.tar.gz"
-      sha256 "3c22cacedad6115a3c99a03f0747e046a85cc4185ac181f6a4f87efa62943e9b"
+      url "https://github.com/zupolgec/redpencil/releases/download/v0.3.15/redpencil_linux_arm64.tar.gz"
+      sha256 "646c385c8d9bbf8ff6f798c7c576e593c45d49fe2af5e26ff974ac13071a7966"
     end
     on_intel do
-      url "https://github.com/zupolgec/redpencil/releases/download/v0.3.14/redpencil_linux_amd64.tar.gz"
-      sha256 "6888726a462dd49e7c1919912535975c6aed5d1d9cd1ddeb16d193d0540e5717"
+      url "https://github.com/zupolgec/redpencil/releases/download/v0.3.15/redpencil_linux_amd64.tar.gz"
+      sha256 "1b9487585122bd2690e896e3f652d306eb721744b1c244875a786c6726c711b4"
     end
   end
 
